@@ -7,192 +7,214 @@
   <meta name="description" content="Dropshadow builds websites for small businesses. See a free sample homepage before you decide.">
   <meta property="og:title" content="Dropshadow | Good work shouldn't blend in">
   <meta property="og:description" content="Websites for small businesses. See a free sample homepage before you decide.">
-  <meta name="theme-color" content="#C3C6DC">
+  <meta name="theme-color" content="#B7BDF2">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
-  <!-- Navigation -->
-  <nav class="nav container" aria-label="Main">
-    <span class="logo">
-      <svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true">
-        <path fill="#17182B" fill-rule="evenodd" transform="translate(13 13)" d="M10 8H44A34 34 0 0 1 44 76H10ZM30 27V57H43A15 15 0 0 0 43 27Z"/>
-        <path fill="#FF7A3D" fill-rule="evenodd" d="M10 8H44A34 34 0 0 1 44 76H10ZM30 27V57H43A15 15 0 0 0 43 27Z"/>
-      </svg>
-      Dropshadow
-    </span>
-    <a class="nav-link" href="#work">Work</a>
-    <a class="nav-link" href="#steps">How it works</a>
-    <a class="nav-button" href="#message">Message Ahad</a>
+  <!-- Navigation. The little sun crosses the bar as you scroll. -->
+  <nav class="nav" id="nav" aria-label="Main">
+    <div class="nav-row container">
+      <a class="logo" href="#top" aria-label="Dropshadow, back to top">
+        <svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true">
+          <path class="logo-shadow" fill-rule="evenodd" d="M10 8H44A34 34 0 0 1 44 76H10ZM30 27V57H43A15 15 0 0 0 43 27Z"/>
+          <path fill="#FF6B2C" fill-rule="evenodd" d="M10 8H44A34 34 0 0 1 44 76H10ZM30 27V57H43A15 15 0 0 0 43 27Z"/>
+        </svg>
+        <span>Dropshadow</span>
+      </a>
+      <a class="nav-link" href="#work">Work</a>
+      <a class="nav-link" href="#steps">How it works</a>
+      <a class="nav-button" href="#message">Message Ahad</a>
+    </div>
+    <span class="nav-sun" id="nav-sun" aria-hidden="true"></span>
   </nav>
 
-  <!-- Hero -->
-  <header class="hero container">
-    <div class="hero-text">
-      <h1>Good work shouldn't blend in</h1>
-      <p class="hero-intro">I'm Ahad. I build websites for small businesses that people love but can't find online.</p>
-      <a class="hero-button" href="#message">Get a sample homepage</a>
-    </div>
-
-    <div class="hero-demo">
-      <div class="tiles" id="scene" role="img" aria-label="Nine tiles. The middle one, your business, is bright and lifted off the page by its shadow.">
-        <div class="tile"></div>
-        <div class="tile"></div>
-        <div class="tile"></div>
-        <div class="tile"></div>
-        <div class="tile tile-business lifted" id="business-tile">
-          <div class="tile-awning"></div>
-          <div class="tile-body">
-            <strong>Your business</strong>
-            <span class="tile-button"></span>
-          </div>
-        </div>
-        <div class="tile"></div>
-        <div class="tile"></div>
-        <div class="tile"></div>
-        <div class="tile"></div>
+  <!-- Morning: hero -->
+  <header class="hero" id="top">
+    <canvas class="town" id="town" role="img" aria-label="A small town of plain buildings. One shop, yours, is bright orange and white, lifted above the rest, and people are walking over to it."></canvas>
+    <div class="hero-row container">
+      <div class="hero-text" id="hero-text">
+        <h1>Good work shouldn't blend in</h1>
+        <p class="hero-intro">I'm Ahad. I build websites for small businesses that people love but can't find online.</p>
+        <a class="button lift up" style="--d:9" href="#message">Get a sample homepage</a>
       </div>
-      <div class="button-row" role="group" aria-label="Compare">
-        <button class="choice toggle" id="without" type="button" aria-pressed="false">Without a website</button>
-        <button class="choice toggle" id="with" type="button" aria-pressed="true">With one</button>
+      <div class="switch" role="group" aria-label="Compare your shop">
+        <button id="without" type="button" aria-pressed="false">Without a website</button>
+        <button id="with" type="button" aria-pressed="true">With one</button>
       </div>
     </div>
   </header>
 
-  <!-- Work -->
-  <section class="work" id="work">
-    <div class="container">
+  <main>
+    <!-- Midday: work -->
+    <section class="work container" id="work">
       <h2>Built and live</h2>
 
       <article class="project">
-        <img class="project-image" src="images/sylva-lens.jpg" width="1264" height="790" alt="The Sylva Lens homepage: gold lettering over a close-up portrait of a man with water running down his face">
+        <a class="screen lift" style="--d:20" href="https://sylvalens.netlify.app" target="_blank" rel="noopener" aria-label="Visit Sylva Lens">
+          <img class="tour" src="images/sylva-lens-tour.jpg" width="1024" height="1958" loading="lazy" alt="The Sylva Lens site: a gold title over a dark portrait, then the wedding portfolio and gallery">
+        </a>
         <div class="project-text">
           <h3>Sylva Lens</h3>
           <p>A photography brand's portfolio, with a gallery for each kind of shoot and a form to book one.</p>
-          <a class="project-link" href="https://sylvalens.netlify.app" target="_blank" rel="noopener">Visit the site</a>
+          <a class="text-link" href="https://sylvalens.netlify.app" target="_blank" rel="noopener">Visit Sylva Lens</a>
         </div>
       </article>
 
       <article class="project project-reversed">
-        <img class="project-image" src="images/noir-coffee.jpg" width="1256" height="785" alt="The Noir Coffee homepage: white lettering over a dark photo of coffee beans, espresso and a latte on wooden boards">
+        <a class="screen lift" style="--d:20" href="https://noircoff.netlify.app" target="_blank" rel="noopener" aria-label="Visit Noir Coffee">
+          <img class="tour" src="images/noir-coffee-tour.jpg" width="1024" height="2050" loading="lazy" alt="The Noir Coffee site: a title over a dark photo of coffee, then the menu with prices and the address and hours">
+        </a>
         <div class="project-text">
           <h3>Noir Coffee</h3>
           <p>A demo site for an imaginary café, with a full menu, opening hours and directions.</p>
-          <a class="project-link" href="https://noircoff.netlify.app" target="_blank" rel="noopener">Visit the site</a>
+          <a class="text-link" href="https://noircoff.netlify.app" target="_blank" rel="noopener">Visit Noir Coffee</a>
         </div>
       </article>
+    </section>
 
-      <h2 class="samples-heading">Sample homepages</h2>
-      <p class="samples-intro">These are design concepts I made to show what's possible. They aren't client projects.</p>
+    <!-- Afternoon: samples -->
+    <section class="ideas container" id="samples">
+      <h2>Sample homepages</h2>
+      <p class="ideas-intro">These are design concepts I made to show what's possible. They aren't client projects. Tap one to play it.</p>
 
       <div class="samples">
-        <article class="sample">
-          <div class="sample-card sample-portrait">
+        <article>
+          <button class="sample sample-portrait lift" style="--d:16" type="button" aria-label="Play the portrait studio idea">
             <span class="sample-headline">Take a seat. You'll look like yourself.</span>
-            <img src="images/portrait-studio.svg" width="280" height="210" alt="">
-          </div>
-          <div>
-            <h3>Portrait studio</h3>
-            <p>For people who hate having their picture taken.</p>
-          </div>
+            <svg viewBox="0 0 280 210" aria-hidden="true">
+              <path d="M40 0H240V130C240 170 262 188 280 210H0C18 188 40 170 40 130Z" fill="#C9708F"/>
+              <ellipse class="spot" cx="140" cy="86" rx="66" ry="72" fill="#F6C6D4"/>
+              <g class="stool">
+                <path d="M122 122L108 194M158 122L172 194M116 160H164" stroke="#2B1022" stroke-width="6" stroke-linecap="round"/>
+                <rect x="106" y="108" width="68" height="16" rx="8" fill="#F2B33D"/>
+              </g>
+            </svg>
+            <span class="flash"></span>
+          </button>
+          <h3>Portrait studio</h3>
+          <p>For people who hate having their picture taken.</p>
         </article>
 
-        <article class="sample">
-          <div class="sample-card sample-graduation">
+        <article>
+          <button class="sample sample-graduation lift" style="--d:16" type="button" aria-label="Play the graduation studio idea">
             <span class="sample-headline">You finished. Now frame it.</span>
-            <img src="images/graduation-studio.svg" width="280" height="210" alt="">
-          </div>
-          <div>
-            <h3>Graduation studio</h3>
-            <p>Shoots by occasion, with booking on WhatsApp.</p>
-          </div>
+            <svg viewBox="0 0 280 210" aria-hidden="true">
+              <path d="M20 176H260V210H20Z" fill="#0E5E3C"/>
+              <g class="cap">
+                <path d="M84 74V124C84 146 196 146 196 124V74Z" fill="#1E3D2E"/>
+                <path d="M140 14L252 66L140 118L28 66Z" fill="#10231A"/>
+                <g class="tassel">
+                  <path d="M140 66L230 76V126" stroke="#E2552B" stroke-width="6" fill="none"/>
+                  <path d="M223 124H237L242 158H218Z" fill="#E2552B"/>
+                </g>
+              </g>
+            </svg>
+          </button>
+          <h3>Graduation studio</h3>
+          <p>Shoots by occasion, with booking on WhatsApp.</p>
         </article>
 
-        <article class="sample">
-          <div class="sample-card sample-interior">
+        <article>
+          <button class="sample sample-interior lift" style="--d:16" type="button" aria-label="Play the interior designer idea">
             <span class="sample-headline">Open the curtains on a better room</span>
-            <img src="images/interior-designer.svg" width="280" height="210" alt="">
-          </div>
-          <div>
-            <h3>Interior designer</h3>
-            <p>Visitors draw the curtains to see the room.</p>
-          </div>
+            <svg viewBox="0 0 280 210" aria-hidden="true">
+              <rect width="280" height="210" fill="#D9E0E2"/>
+              <rect x="92" y="22" width="96" height="100" fill="#8CC4E6"/>
+              <circle cx="164" cy="50" r="13" fill="#FFD25E"/>
+              <path d="M140 22V122M92 72H188" stroke="#FFFFFF" stroke-width="6"/>
+              <rect y="176" width="280" height="34" fill="#A9774F"/>
+              <rect x="78" y="118" width="124" height="44" rx="12" fill="#2B4A5E"/>
+              <rect x="66" y="136" width="148" height="46" rx="12" fill="#365C74"/>
+              <g class="curtain curtain-left"><path d="M0 0H58V210H0Z" fill="#E98A6B"/><path d="M16 0V210M36 0V210" stroke="#C96A4E" stroke-width="5"/></g>
+              <g class="curtain curtain-right"><path d="M222 0H280V210H222Z" fill="#E98A6B"/><path d="M244 0V210M264 0V210" stroke="#C96A4E" stroke-width="5"/></g>
+              <rect width="280" height="9" fill="#1E2A33"/>
+            </svg>
+          </button>
+          <h3>Interior designer</h3>
+          <p>Visitors draw the curtains to see the room.</p>
         </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- How it works and price -->
-  <section class="steps container" id="steps">
-    <div class="offer">
-      <h2>See it before you decide</h2>
-      <div class="price">
-        <span class="price-label">Launch price, starting from</span>
-        <div class="price-row">
-          <strong class="price-now"><span class="naira">₦</span>80,000</strong>
-          <del class="price-before">₦150,000</del>
+    <!-- Sunset: price and steps -->
+    <section class="offer" id="steps">
+      <span class="big-sun" id="big-sun" aria-hidden="true"></span>
+      <div class="container">
+        <div class="offer-top">
+          <h2>See it before you decide</h2>
+          <div class="price lift" id="price" style="--d:18">
+            <span>Launch price, starting from</span>
+            <strong class="price-now"><span class="naira">₦</span><span id="price-number">80,000</span></strong>
+            <del class="price-before">₦150,000</del>
+            <p>Ready in about <strong>7 days</strong> once I have your photos and details.</p>
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li>
+            <div class="step-picture lift" style="--d:5" aria-hidden="true">
+              <span class="bubble">Hello Ahad</span>
+            </div>
+            <h3>1. You tell me what you do</h3>
+            <p>A WhatsApp message is enough. Send your best photos if you have them.</p>
+          </li>
+          <li>
+            <div class="step-picture step-sketch lift" style="--d:16" aria-hidden="true">
+              <i></i><i></i><i></i><i></i>
+            </div>
+            <h3>2. I design a sample homepage</h3>
+            <p>It's made for your trade and your customers. Looking is free.</p>
+          </li>
+          <li>
+            <div class="step-picture step-site lift" style="--d:30" aria-hidden="true">
+              <i></i><i></i><i></i><i></i>
+            </div>
+            <h3>3. If you like it, I build the real site</h3>
+            <p>It works on phones and sends customers straight to your WhatsApp.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Night: WhatsApp message builder -->
+    <section class="message" id="message">
+      <canvas class="town night-town" id="night-town" role="img" aria-label="The same town at night. Your shop is lit up, with your business name on its sign."></canvas>
+      <div class="container">
+        <div class="message-form">
+          <h2>What do you do?</h2>
+          <div class="trades" role="group" aria-label="Your trade">
+            <!-- data-line goes into the WhatsApp message. data-colour paints the shop. -->
+            <button class="trade" type="button" data-line="run a photography studio" data-colour="#FF6B2C" aria-pressed="true">Photography</button>
+            <button class="trade" type="button" data-line="do interior design" data-colour="#35B8A6" aria-pressed="false">Interiors</button>
+            <button class="trade" type="button" data-line="make clothes" data-colour="#F0569A" aria-pressed="false">Fashion</button>
+            <button class="trade" type="button" data-line="do food and events" data-colour="#E8432E" aria-pressed="false">Food and events</button>
+            <button class="trade" type="button" data-line="run a small business" data-colour="#5C8BFF" aria-pressed="false">Something else</button>
+          </div>
+          <!-- Only shows when "Something else" is picked -->
+          <label class="field field-other" id="other-field" hidden>
+            Tell me what you do
+            <input id="other" type="text" maxlength="80" placeholder="e.g. hair styling" autocomplete="off">
+          </label>
+          <label class="field">
+            Business name
+            <input id="business" type="text" maxlength="60" placeholder="e.g. Ada's Kitchen" autocomplete="organization">
+          </label>
+          <div class="preview">
+            <span>Your message to Ahad</span>
+            <p id="preview" aria-live="polite">Hello Ahad, I run a photography studio. I'd like to see a sample homepage.</p>
+          </div>
+          <a class="button lift up" style="--d:8" id="send" href="https://wa.me/2347068737281?text=Hello%20Ahad%2C%20I%20run%20a%20photography%20studio.%20I%27d%20like%20to%20see%20a%20sample%20homepage." target="_blank" rel="noopener">Send on WhatsApp</a>
         </div>
       </div>
-      <p>Ready in about <strong class="keep-together">7 days</strong> once I have your photos and details.</p>
-    </div>
+    </section>
+  </main>
 
-    <ol class="step-list">
-      <li>
-        <span class="step-number">1</span>
-        <div>
-          <strong>You tell me what you do</strong>
-          A WhatsApp message is enough. Send your best photos if you have them.
-        </div>
-      </li>
-      <li>
-        <span class="step-number">2</span>
-        <div>
-          <strong>I design a sample homepage</strong>
-          It's made for your trade and your customers. Looking is free.
-        </div>
-      </li>
-      <li>
-        <span class="step-number">3</span>
-        <div>
-          <strong>If you like it, I build the real site</strong>
-          It works on phones and sends customers straight to your WhatsApp.
-        </div>
-      </li>
-    </ol>
-  </section>
-
-  <!-- WhatsApp message builder -->
-  <section class="message" id="message">
-    <div class="message-grid container">
-      <div class="message-form">
-        <h2>What do you do?</h2>
-        <div class="button-row" role="group" aria-label="Your trade">
-          <!-- data-line is the sentence that goes into the WhatsApp message -->
-          <button class="choice trade" type="button" data-line="run a photography studio" aria-pressed="true">Photography</button>
-          <button class="choice trade" type="button" data-line="do interior design" aria-pressed="false">Interiors</button>
-          <button class="choice trade" type="button" data-line="make clothes" aria-pressed="false">Fashion</button>
-          <button class="choice trade" type="button" data-line="do food and events" aria-pressed="false">Food and events</button>
-          <button class="choice trade" type="button" data-line="run a small business" aria-pressed="false">Something else</button>
-        </div>
-        <label class="field">
-          Business name
-          <input id="business" type="text" placeholder="e.g. Ada's Kitchen" autocomplete="organization">
-        </label>
-      </div>
-
-      <div class="message-preview">
-        <span class="message-label">Your message to Ahad</span>
-        <p id="preview" aria-live="polite">Hello Ahad, I run a photography studio. I'd like to see a sample homepage.</p>
-        <a class="send-button" id="send" href="https://wa.me/2347068737281?text=Hello%20Ahad%2C%20I%20run%20a%20photography%20studio.%20I%27d%20like%20to%20see%20a%20sample%20homepage." target="_blank" rel="noopener">Send on WhatsApp</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
   <footer class="footer">
     <div class="footer-row container">
       <strong>Website by Dropshadow, obviously</strong>
@@ -200,6 +222,7 @@
     </div>
   </footer>
 
+  <script src="town.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
