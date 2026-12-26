@@ -177,7 +177,7 @@ function countDown() {
 }
 
 // ---------- WhatsApp message builder ----------
-const PHONE = '2347068737281'; // your WhatsApp number, with no + or spaces
+const PHONE = '2347053856515'; // your WhatsApp number, with no + or spaces
 
 const trades = [...document.querySelectorAll('.trade')];
 const business = $('business');
@@ -201,7 +201,7 @@ function updateMessage() {
   const isOther = picked.dataset.line === 'run a small business';
   otherField.hidden = !isOther;
 
-  let text = 'Hello Ahad, ' + ((isOther && ownWords()) || 'I ' + picked.dataset.line);
+  let text = 'Hello Dropshadow, ' + ((isOther && ownWords()) || 'I ' + picked.dataset.line);
   if (name) text += ' and my business is called ' + name;
   text += ". I'd like to see a sample homepage.";
 
